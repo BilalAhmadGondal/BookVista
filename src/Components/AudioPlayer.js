@@ -44,6 +44,7 @@ const AudioPlayer = ({ text }) => {
   };
 
   return (
+    
     <div className="audio-player">
       <button onClick={handlePlay} disabled={isPlaying}>▶ Play</button>
       <button onClick={handlePause} disabled={!isPlaying}>⏸ Pause</button>
