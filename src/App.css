@@ -1,38 +1,1010 @@
-.App {
-  text-align: center;
+
+.myhomepage{
+
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.mynavbar ul{
+ 
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  list-style: none;
+  gap: 50px;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  
+}
+
+
+.mynavbar ul li{
+  color: white;
+
+  font-family: Arial;
+  font-size: 18px;
+  text-align: center;
+
+}
+
+.mynavbar a{
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+}
+
+
+.myheader{
+
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  height: 47px; 
+  width: 100%;
+  z-index: 1000; 
+
+     background-color: rgb(27, 119, 200);
+
+           
+}
+ 
+.mysearchbar{
+
+  width: 100%;
+  height: 5vw;
+  margin-top: 55px;
+
+}
+.search-form {
+
+  background-color: white;
+  height: 5vw;
+  
+     display: flex;
+     justify-content: center;
+    padding-left: 10px;
+
+  gap: 20px;
+
+}
+.search-form input{
+
+ 
+  height:34px;
+  margin-top: 20px;
+  width: 440px;
+    border: 0.2px solid rgb(136, 134, 134);
+
+}
+.mylogo{
+
+   position: absolute;
+   top: 47px;
+    left: 24px;
+    font-family: Roboto;
+    color: black;
+}
+.search-form .c1{
+
+  font-size: 14px;
+  padding-left: 15px;
+box-sizing: border-box;
+  
+}
+
+
+.search-form .c2{
+
+height:34px;
+  margin-top: 20px;
+  margin-right: 10px;
+  width: 68px;
+  color: rgb(27, 119, 200);
+  border: 0.2px solid rgb(136, 134, 134);
+  
+  background-color: white;
+  font-size: 20px;
+  text-align: center;
+  
+}
+.search-form .c2{
+
+ font-size: 14px;
+ font-weight: bold;
+
+}
+.myhero{
+
+width: 100vw;
+height: 10vw;
+
+
+
+}
+
+.myhero .mybanner{
+
+  text-align: center;
+
+
+
+
+}
+
+.mybanner h1{
+
+font-family: Poppins;
+font-size: 60px;
+
+color: rgb(251, 122, 41);
+}
+.mybanner p{
+
+  font-family: Roboto;
+  font-size: 17.9px;
+  display: inline-block;
+
+  padding-left: 15px;
+  position: relative;
+  bottom: 60px;
+  right: 21px;
+ 
+}
+.search-form button:hover{
+
+  /* background-color: rgb(135, 187, 189);   */
+  color:  rgb(251, 122, 41);
+
+  /* text-decoration: underline; */
+
+
+}
+.mynavbar a:hover{
+
+ text-decoration: underline white;
+}
+.MyResults{
+
+
+
+  
+  width: 100%;
+  height: 85vh;
+
+  border-bottom: 0.2px solid rgb(201, 197, 197);
+  border-width: 100%;
+  
+}
+
+.card-body button:hover{
+
+ text-decoration: underline;
+ 
+ background-color :rgb(135, 187, 189);
+color: white;
+}
+.card-body button{
+
+  
+height:31px;
+  /* margin-top: 20px;
+  margin-right: 15px; */
+  width: 90px;
+  color:black;
+  border: 1px solid black;
+
+  background-color: white;
+  font-size: 12px;
+  
+}
+
+.NewRelease p{
+
+  font-family: Roboto;
+  color: rgb(27, 119, 200);
+  font-size: 24px;
+
+  margin-left: 10px;
+
+}
+.NewRelease a{
+
+  font-family: Roboto;
+  color: rgb(136, 131, 131);
+  font-size: 24px;
+  position: relative;
+   margin-left: 40px;
+   top: 24px;
+   text-decoration: none;
+}
+.NewRelease a:hover{
+
+  text-decoration: underline ;
+}
+.NewRelease{
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.paginationbuttons {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  width: 95%;
+  display: flex;
+  justify-content: space-between;
+  transform: translate(-50%,  -50%);
+  padding: 0 10px;
+  gap: 40px;
+  z-index: 10;
+
+}
+
+.paginationbuttons button {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: rgb(58, 133, 238);
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.paginationbuttons button:hover {
+  transform: scale(1.3);
+  color: darkred;
+}
+
+.prevbutton:disabled,
+.nextbutton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.booklibrary {
+  width: 100%;
+  padding: 20px;
+  position: relative;
+  text-align: center;
+  
+} 
+
+
+.bookcard-block {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.card-body .card-title{
+
+  font-family: Poppins;
+color:  rgb(27, 119, 200);
+font-size: 18px;
+/* padding-right: 80px; */
+}
+
+
+.card .card-body{
+
+margin-top: 40px;
+
+
+}
+.mypublisher{
+ font-family: Poppins;
+  font-size: 16px;
+  color: rgb(138, 135, 135);
+
+}
+.card-body .myauthor{
+
+  font-family: Poppins;
+  font-size: 16px;
+  color: rgb(138, 135, 135);
+ /* padding-right: 89px;
+ margin-bottom: 10px; */
+
+}
+
+
+.card-body .mycategory{
+
+ font-family: Poppins;
+ font-size: 16px;
+ color: rgb(138, 135, 135);
+ /* padding-right: 89px; */
+
+
+ } 
+
+
+ .footerblock{
+
+  width: 100%;
+  height: 70vh;
+  background-color: black
+
+ }
+
+.footercontent{
+
+  display: flex;
+  justify-content: center;
+
+
+   gap: 60px;
+  padding-top: 140px;
+  font-family: Arial;
+  font-size: 17px;
+  
+  
+}
+
+.quicklink ul a li{
+
+  list-style: none;
+  
+
+}
+.quicklink ul a li{
+
+
+  text-decoration: none;
+  color: white
+}
+.quicklink ul a{
+
+cursor: pointer;
+
+  text-decoration: none;
+  color: white;
+
+}
+.quicklink ul a:hover{
+
+  
+  text-decoration: underline;
+  color: white;
+   cursor: pointer;
+}
+.SocialLinks ul a li{
+
+list-style: none;
+
+}
+.SocialLinks ul a{
+
+  cursor: pointer;
+
+  text-decoration: none;
+  color: white;
+}
+.SocialLinks ul a:hover{
+
+  text-decoration: underline;
+  color: white;
+}
+.Featuresblock ul li{
+
+
+  list-style: none;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.SocialLinks{
+
+  color: white;
+}
+.Featuresblock{
+
+  color: white;
+}
+.quicklink{
+
+  color: white;
+}
+.mybrand{
+
+  color: white;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.AIfeatures{
+
+  padding-left: 30px;
+  color:  rgb(251, 122, 41);
+
+
+}
+.quickLinkblock {
+
+
+  color:  rgb(251, 122, 41);
+}
+.sociallinkblock{
+
+  color:  rgb(251, 122, 41);
+}
+.linkslist{
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+}
+.featureslist{
+
+display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+
+}
+.sociallink{
+
+
+display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+}
+.copyright{
+
+  display: flex;
+  color: white;
+  flex-direction: row;
+  justify-content: center;
+  padding-top: 110px;
+
+  /* border-top: 1px solid white; */
+  width: 100vw;
+  height: 5vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.copyright a{
+
+
+  background-color: black;
+   color: white;
+  text-decoration: none;
+}
+.mybrand .mytitle{
+
+
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: rgb(251, 122, 41);
+}
+.mybrand .p{
+
+  font-family: Roboto;
+  font-size: 17px;
+  color: white;
+
+}
+
+
+.myhomepage {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* ✅ Prevent horizontal overflow across whole page */
+}
+
+.mynavbar ul {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap; /* ✅ Allow wrapping to prevent overflow on small screens */
+}
+
+.card {
+  overflow: hidden; /* ✅ Prevent image or content from overflowing card */
+}
+
+.card-body {
+  word-wrap: break-word; /* ✅ Break long words */
+  overflow: hidden; /* ✅ Contain overflowing content */
+  text-overflow: ellipsis;
+}
+
+.card-body .card-title,
+.card-body .myauthor,
+.card-body .mycategory,
+.card-body .mypublisher {
+  white-space: nowrap;       /* ✅ Keep single line */
+  overflow: hidden;          /* ✅ Hide overflow text */
+  text-overflow: ellipsis;   /* ✅ Add "..." for overflow text */
+  display: block;
+  max-width: 100%;           /* ✅ Prevent stretching */
+}
+
+.bookcard-block {
+  display: flex;
+  flex-wrap: wrap; /* ✅ Cards will wrap to avoid horizontal overflow */
+  gap: 20px;
+  justify-content: center;
+  flex-direction: row;
+  overflow: hidden; /* ✅ Prevent block from causing overflow */
+}
+
+.mybanner {
+  overflow: hidden; /* ✅ Prevent banner text overflow */
+  word-wrap: break-word;
+}
+
+.mybanner h1, .mybanner p {
+  text-align: center;
+  overflow-wrap: break-word; /* ✅ Handle long words gracefully */
+  max-width: 100%;
+}
+
+.footerblock {
+  width: 100%;
+  height: auto; /* ✅ Allow footer to expand naturally */
+  background-color: black;
+  overflow: hidden; /* ✅ Contain any internal overflow */
+}
+
+.footercontent {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* ✅ Allow footer sections to wrap */
+  gap: 60px;
+  padding-top: 140px;
+  font-family: Arial;
+  font-size: 17px;
+  overflow: hidden; /* ✅ Prevent content overflow */
+}
+
+.quicklink ul,
+.Featuresblock ul,
+.SocialLinks ul {
+  overflow-wrap: break-word; /* ✅ Prevent long text overflow */
+}
+
+.copyright {
+  display: flex;
+  color: white;
+  flex-direction: row;
+  justify-content: center;
+  padding-top: 110px;
+  width: 100vw;
+  height: auto; /* ✅ Allow dynamic height */
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center; /* ✅ Align text properly */
+  overflow: hidden; /* ✅ Contain long footer text */
+  flex-wrap: wrap; /* ✅ Wrap if needed */
+}
+
+
+.heart-icon:hover {
+  color: rgb(135, 134, 134);  
+}
+
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6); /* Dim background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.header{
+
+  background-attachment: fixed;
+
+}
+
+.modal-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.modal-content input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+.modal-content button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-content span {
+  color: #007bff;
+  cursor: pointer;
+}
+
+.card-body {
+  text-align: left; /* Align all items to the left */
+  margin-top: 40px;
+  word-wrap: break-word;
+  overflow: hidden; /* Allow full content visibility */
+  text-overflow: unset;
+}
+
+/* Title — full text, slightly larger */
+
+.card-body .card-title {
+  font-family: Poppins;
+  color: rgb(27, 119, 200);
+  font-size: 20px; /* Increased from 18px */
+  font-weight: 500;
+  white-space: normal; /* ✅ Allow wrapping to multiple lines */
+    /* ✅ No text hiding */
+  text-overflow: unset;
+  display: block;
+  margin-bottom: 6px;
+} 
+.card {
+  position: relative; /* ✅ ensures the icon positions inside card */
+  overflow: hidden;   /* ✅ prevent overlapping */
+}
+
+
+/* Other info — slightly smaller */
+.card-body .myauthor,
+.card-body .mycategory,
+.card-body .mypublisher {
+  font-family: Poppins;
+  font-size: 17px; /* Decreased from 16px */
+  color: rgb(138, 135, 135);
+  margin-bottom: 3px;
+  display: block;
+  white-space: normal;
+  overflow: visible;
+  
+}
+
+
+.card-body .card-title{
+
+  text-decoration: none;
+  cursor: pointer;
+  
+  
+ 
+
+}
+
+.card-body .card-title:hover{
+ 
+  text-decoration: underline;
+  
+
+}
+
+
+
+/* Button — keep clean layout */
+.card-body button {
+  margin-top: 10px;
+  height: 31px;
+  width: 90px;
+  color: black;
+  border: 1px solid black;
+  background-color: white;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.card-body button:hover {
+  text-decoration: underline;
+  background-color: rgb(135, 187, 189);
+  color: white;
+}
+.bookmainsection{
+
+ 
+  display: flex;
+  gap: 40px;
+margin-top: 100px;
+  height: 70vh;
+
+  width: 80vw;
+  border: 0.1px solid rgb(168, 170, 170);
+    
+    justify-self: center;
+
+   align-items: flex-start;
+
+}
+.bookdetails{
+
+  margin-top: -40px;
+}
+.bookdetails .mybooktitle{
+
+font-family: Poppins;
+font-size: 40px;
+
+}
+
+.bookimage{
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+ 
+
+}
+
+.wishlistbutton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px; /* space between icon and text */
+  background-color: #f5f7ff;
+  color: #1b77c8;
+  border: 1px solid #1b77c8;
+  border-radius: 25px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-family: Poppins, sans-serif;
+  font-size: 17px;
+  transition: all 0.3s ease;
+  margin-top: 18px;
+  
+}
+
+.wishlistbutton:hover {
+  background-color: #1b77c8;
+  color: white;
+}
+.summarybutton{
+ display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px; /* space between icon and text */
+  background-color: #f5f7ff;
+  color: #1b77c8;
+  border: 1px solid #1b77c8;
+  border-radius: 25px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-family: Poppins, sans-serif;
+  font-size: 17px;
+  transition: all 0.3s ease;
+  margin-top: 15.3px;
+ 
+
+}
+.summarybutton:hover{
+
+background-color:  #1b77c8 ;
+color: white;
+
+}
+
+.s-innertext{
+
+   font-weight: 500;
+  font-family: Poppins;
+}
+.heart-icon {
+  font-size: 18px;
+  color: inherit; /* takes color from button */
+  transition: transform 0.2s ease;
+}
+
+.wishlistbutton:hover .heart-icon {
+  transform: scale(1.2);
+  color: white;
+}
+
+.buttontext {
+  font-weight: 500;
+  font-family: Poppins;
+  
+}
+
+.bookmainsection .bookdetails{
+
+  font-family: Poppins;
+  font-size: 20px;
+  padding-bottom: 15px;
+
+}
+.preview-link {
+  color: rgb(27, 119, 200);
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.preview-link:hover {
+  color: rgb(251, 122, 41);
+}
+
+.preview-frame {
+  width: 90%;
+  margin: 0 auto;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+.description{
+
+ height: 60vh;
+
+  width: 80vw;
+  border: 0.1px solid rgb(168, 170, 170);
+    justify-self: center;
+
+    margin-top: 30px;
+
+    margin-bottom: 30px;
+    font-family: Poppins;
+    font-size: 20px;
+    padding: 20px;
+ }
+
+.summarysection {
+  
+ height: 40vh;
+
+  width: 80vw;
+  border: 0.1px solid rgb(168, 170, 170);
+    justify-self: center;
+
+    margin-top: 30px;
+
+    margin-bottom: 30px;
+    font-family: Poppins;
+    font-size: 20px;
+    padding: 20px;
+} 
+.aboutheader{
+
+    justify-self: center;
+    font-family: Poppins;
+    font-size: 30px;
+   margin-top: 5px;
+    color: rgb(251, 122, 41);
+font-weight: bold;
+
+}
+.aboutmainpage{
+
+ 
+ height: 150vh;
+
+  width: 80vw;
+  border: 0.1px solid rgb(168, 170, 170);
+    justify-self: center;
+
+    margin-top: 100px;
+
+    margin-bottom: 35px;
+    font-family: Poppins;
+    font-size: 20px;
+    padding: 20px;
+
+
+}
+
+.aboutmainsection p{
+
+margin-top: 70px;
+
+}
+
+
+.chatbotheader{
+
+width: 100%;
+height: 60px;
+   font-family: Poppins;
+   font-size: 40px;
+font-weight: bold;
+  margin-top: 60px;
+
+  border-bottom: 0.1px solid rgb(168, 170, 170);
+}
+
+.chatbotheader span{
+
+  padding-left: 150px;
+}
+
+.chatbotbody{
+
+  width: 100%;
+  height: 500px;
+}
+.botinputholder {
+  position: relative;
+  width: 540px;
+  margin: 25px auto;
+
+}
+
+.botinputholder input {
+  height: 38px;
+  width: 100%;
+  border: 0.1px solid rgb(168, 170, 170);
+  border-radius: 13px;
+  padding-right: 40px; /* space for icon */
+  padding-left: 15px;
+  font-size: 16px;
+}
+
+.sendIcon {
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #555;
+  cursor: pointer;
+}
+.sendIcon:hover {
+  transform: translateY(-50%) scale(1.2);  /* slightly bigger */
+  transition: 0.2s ease;
+}
+
+.audio-player {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.audio-player button {
+  padding: 6px 12px;
+  border: 1px solid #1b77c8;
+  background-color: #f5f7ff;
+  color: #1b77c8;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.audio-player button:hover:not(:disabled) {
+  background-color: #1b77c8;
+  color: white;
+}
+
+.audio-player button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.audio-progress {
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  color: #1b77c8;
 }
